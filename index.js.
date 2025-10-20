@@ -1,0 +1,37 @@
+// Task 1: Create the Order System
+// Create a 2D array with drinks and pastries
+let orders = [
+  ["Latte", "Tea", "Espresso"], 
+  ["Croissant", "Muffin", "Bagel"]
+];
+
+// Task 2: Log the number of drinks and pastries using .length
+console.log("Number of drinks:", orders[0].length);
+console.log("Number of pastries:", orders[1].length);
+
+// Task 3: Access Orders Using Bracket Notation (hardcoded)
+console.log("First drink:", orders[0][0]);       
+console.log("Last pastry:", orders[1][2]);       
+console.log("Second drink:", orders[0][1]);     
+
+// Task 4: Access Orders Dynamically with Variables
+let drinkIndex = 2;  
+let pastryIndex = 0; 
+
+console.log("Dynamic drink:", orders[0][drinkIndex]);   
+console.log("Dynamic pastry:", orders[1][pastryIndex]); 
+
+// Task 5: Loop through all drink items dynamically
+console.log("All drink orders:");
+for (let i = 0; i < orders[0].length; i++) {
+  console.log(orders[0][i]);
+}
+
+// Task 6: Add a new drink order dynamically
+orders[0].push("Flat White");  
+
+// Log the updated number of drinks
+console.log("Updated number of drinks:", orders[0].length);
+
+// Check updated drink list
+console.log("Updated drinks list:", orders[0]);
